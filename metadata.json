@@ -1,0 +1,6 @@
+{
+  "name": "Так Грамм",
+  "description": "Мессенджер в стиле Telegram Web с полностью жёлтым утиным интерфейсом, стикерпаками уточек и настраиваемыми цветовыми темами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
